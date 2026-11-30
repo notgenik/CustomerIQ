@@ -1,0 +1,7 @@
+data/raw/
+data/processed/cleaned_retail.csv
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.vscode/
+.DS_Store

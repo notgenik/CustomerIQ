@@ -1,0 +1,149 @@
+{
+    "training_timestamp": "2026-11-26T19:21:37.550194",
+    "n_clusters": 4,
+    "n_customers": 5878,
+    "total_revenue": 17743429.16,
+    "dataset_stats": {
+        "initial_rows": 1067371,
+        "missing_customer_id_dropped": 243007,
+        "cancellations_removed": 18744,
+        "non_positive_quantity_dropped": 0,
+        "non_positive_price_dropped": 71,
+        "final_cleaned_rows": 805549,
+        "rows_removed_total": 261822,
+        "retention_rate_pct": 75.47,
+        "unique_customers": 5878,
+        "unique_invoices": 36969
+    },
+    "features": [
+        "Recency",
+        "Frequency",
+        "Moneatary"
+    ],
+    "eval_results": {
+        "k_values": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+        ],
+        "inertias": [
+            8588.809588504442,
+            6351.979841861563,
+            4918.640145627779,
+            4097.826754791096,
+            3552.9825298669434,
+            3184.8414201092337,
+            2891.5956236037937
+        ],
+        "silhouette_scores": [
+            0.4373515281941116,
+            0.3464122709316177,
+            0.3643520700826865,
+            0.34162340441604155,
+            0.3346860491652742,
+            0.30269229148546173,
+            0.29696731066630466
+        ],
+        "recommended_k_silhouette": 2
+    },
+    "persona_map": {
+        "0": {
+            "name": "Champions / VIPs",
+            "desc": "High spenders who buy frequently and visited very recently. Your most valuable assets.",
+            "action": "Reward loyalty with VIP perks, early access to new lines, exclusive offers, and dedicated services.",
+            "color": "#10B981"
+        },
+        "2": {
+            "name": "Loyal Customers",
+            "desc": "Regular shoppers with consistent repeat purchase and solid monetary.",
+            "action": "Upsell premium offering, cross-sell related categories, and enroll into tiered loyalty rewards.",
+            "color": "#3B82F6"
+        },
+        "3": {
+            "name": "Potential / Promising",
+            "desc": "Recent shoppers with moderate spend and low/medium frequency. High upside potential.",
+            "action": "Nurture with personalised onboarding, product recommendations, and time-sensitive welcome back incentives.",
+            "color": "#F59E0B"
+        },
+        "1": {
+            "name": "At Risk / Inactive",
+            "desc": "Purchased long ago with low frequency and low spend. At danger of total churn.",
+            "action": "Win-back email campaigns with steep clearance discounts or reactivation surveys to learn why they left.",
+            "color": "#EF4444"
+        }
+    },
+    "cluster_profiles": [
+        {
+            "Cluster": 0,
+            "Customer_Count": 1188,
+            "Pct_Customers": 20.21,
+            "Total_Revenue": 13085069.68,
+            "Pct_Revenue": 73.75,
+            "Recency_Mean": 27.4,
+            "Recency_Median": 16.5,
+            "Frequency_Mean": 19.3,
+            "Frequency_Median": 13.0,
+            "Monetary_Mean": 11014.37,
+            "Monetary_Median": 5126.799999999999,
+            "Persona": "Champions / VIPs",
+            "Description": "High spenders who buy frequently and visited very recently. Your most valuable assets.",
+            "Strategy": "Reward loyalty with VIP perks, early access to new lines, exclusive offers, and dedicated services.",
+            "Color": "#10B981"
+        },
+        {
+            "Cluster": 1,
+            "Customer_Count": 1974,
+            "Pct_Customers": 33.58,
+            "Total_Revenue": 643026.91,
+            "Pct_Revenue": 3.62,
+            "Recency_Mean": 395.9,
+            "Recency_Median": 404.0,
+            "Frequency_Mean": 1.4,
+            "Frequency_Median": 1.0,
+            "Monetary_Mean": 325.75,
+            "Monetary_Median": 283.58000000000004,
+            "Persona": "At Risk / Inactive",
+            "Description": "Purchased long ago with low frequency and low spend. At danger of total churn.",
+            "Strategy": "Win-back email campaigns with steep clearance discounts or reactivation surveys to learn why they left.",
+            "Color": "#EF4444"
+        },
+        {
+            "Cluster": 2,
+            "Customer_Count": 1465,
+            "Pct_Customers": 24.92,
+            "Total_Revenue": 2933080.12,
+            "Pct_Revenue": 16.53,
+            "Recency_Mean": 227.9,
+            "Recency_Median": 185.0,
+            "Frequency_Mean": 5.1,
+            "Frequency_Median": 5.0,
+            "Monetary_Mean": 2002.1,
+            "Monetary_Median": 1509.04,
+            "Persona": "Loyal Customers",
+            "Description": "Regular shoppers with consistent repeat purchase and solid monetary.",
+            "Strategy": "Upsell premium offering, cross-sell related categories, and enroll into tiered loyalty rewards.",
+            "Color": "#3B82F6"
+        },
+        {
+            "Cluster": 3,
+            "Customer_Count": 1251,
+            "Pct_Customers": 21.28,
+            "Total_Revenue": 1082252.45,
+            "Pct_Revenue": 6.1,
+            "Recency_Mean": 28.4,
+            "Recency_Median": 24.0,
+            "Frequency_Mean": 3.0,
+            "Frequency_Median": 3.0,
+            "Monetary_Mean": 865.11,
+            "Monetary_Median": 743.17,
+            "Persona": "Potential / Promising",
+            "Description": "Recent shoppers with moderate spend and low/medium frequency. High upside potential.",
+            "Strategy": "Nurture with personalised onboarding, product recommendations, and time-sensitive welcome back incentives.",
+            "Color": "#F59E0B"
+        }
+    ]
+}
